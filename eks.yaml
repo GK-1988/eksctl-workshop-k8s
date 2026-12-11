@@ -9,5 +9,5 @@ managedNodeGroups:
   - name: roboshop-dev
     spot: true
     instanceTypes:
-      - t3.micro
+      - t3.small
     desiredCapacity: 2
